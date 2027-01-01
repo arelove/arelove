@@ -14,7 +14,7 @@
 
 <h2>Under the hood</h2>
 
-<p><b>Orbita</b> keeps a file index in Rust and sends only the visible part of the tree to the interface. On NTFS, it can reuse the index between scans. <a href="https://github.com/arelove/orbita#how-scans-work">How scanning works</a></p>
+<p><b>Orbita</b> keeps a file index in Rust and sends only the visible part of the tree to the interface. On NTFS, it can reuse the index between scans. <a href="https://github.com/arelove/orbita/blob/main/docs/scanning.md">How scanning works</a></p>
 
 <p><b>Infinity Loop</b> can map its own source tree. You can <a href="https://github.com/arelove/infinity-loop/blob/HEAD/docs/structure-map.png">open the map</a> and compare it with the code.</p>
 
