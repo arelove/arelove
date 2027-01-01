@@ -29,4 +29,4 @@
 <li><a href="https://github.com/telegramdesktop/tdesktop/pull/30470">Telegram Desktop #30470</a> · Fixed a misleading photo hint for groups and channels.</li>
 </ul>
 
-<p>Open to US relocation with employer sponsorship. <a href="mailto:multidigger7@gmail.com">Get in touch</a></p>
+<p>Open to US relocation with employer sponsorship. <a href="mailto:multidigger7@gmail.com">multidigger7@gmail.com</a></p>
