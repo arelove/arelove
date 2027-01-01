@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="46" viewBox="0 0 150 46" role="img">
+<title>email</title><defs><clipPath id="frame"><rect x="0" y="0" width="150" height="46" rx="9" fill="white" opacity="1"/></clipPath></defs>
+<style>@media (prefers-reduced-motion:no-preference){}</style><g clip-path="url(#frame)"><rect x="0" y="0" width="150" height="46" rx="0" fill="#201929" opacity="1"/><path d="M2 5H22V19H2ZM2 5L12 13 22 5" fill="none" stroke="#ff77b4" stroke-width="1.8" opacity="1" transform="translate(15 11)" stroke-linejoin="round"/><text x="49" y="30" fill="#fff4f8" font-family="Arial,sans-serif" font-weight="600" font-size="20" >Email</text></g></svg>
