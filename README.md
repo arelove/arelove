@@ -10,7 +10,16 @@
 
 <p align="center"><a href="https://github.com/arelove/goliath-siem"><img src="assets/goliath-siem.svg" alt="Goliath | Security data platform" width="49%"></a> <a href="https://github.com/arelove/wdk-safe"><img src="assets/wdk-safe.svg" alt="wdk-safe | Windows driver library" width="49%"></a></p>
 
-<p><b>Downloads</b> &nbsp; <a href="https://github.com/arelove/orbita/releases/latest">Orbita</a> &nbsp; / &nbsp; <a href="https://github.com/arelove/infinity-loop/releases/latest">Infinity Loop</a></p>
+<p><b>Download</b> &nbsp; <a href="https://github.com/arelove/orbita/releases/latest">Orbita</a> &nbsp; / &nbsp; <a href="https://github.com/arelove/infinity-loop/releases/latest">Infinity Loop</a> &nbsp; / &nbsp; <a href="https://github.com/arelove/dns-switcher/releases/latest">DNS Switcher</a> &nbsp; / &nbsp; <a href="https://github.com/arelove/x-pass-remastered/releases/latest">X-Pass</a></p>
+
+<p><b>748</b> release asset downloads across my public repositories, excluding forks (Jan 2, 2027).</p>
+
+<h2>Open source contributions</h2>
+
+<ul>
+<li><a href="https://github.com/ajrcarey/pdfium-render/pull/264">pdfium-render #264</a> · Fixed a use-after-free on document close and a double-free when dropping a page object.</li>
+<li><a href="https://github.com/telegramdesktop/tdesktop/pull/30470">Telegram Desktop #30470</a> · Fixed a misleading photo hint for groups and channels.</li>
+</ul>
 
 <h2>Under the hood</h2>
 
@@ -21,12 +30,5 @@
 <p><b>Goliath</b> checks its detection engine against a reference evaluator. I also track instruction counts in CI to catch performance regressions. <a href="https://github.com/arelove/goliath-siem/blob/HEAD/docs/benchmarks.md">Reproduce the benchmarks</a></p>
 
 <p><b>wdk-safe</b> explores which Windows driver contracts Rust can enforce at compile time. <a href="https://github.com/arelove/wdk-safe/blob/HEAD/docs/SAFETY.md">Read the safety notes</a></p>
-
-<h2>Open source contributions</h2>
-
-<ul>
-<li><a href="https://github.com/ajrcarey/pdfium-render/pull/264">pdfium-render #264</a> · Fixed a use-after-free on document close and a double-free when dropping a page object.</li>
-<li><a href="https://github.com/telegramdesktop/tdesktop/pull/30470">Telegram Desktop #30470</a> · Fixed a misleading photo hint for groups and channels.</li>
-</ul>
 
 <p>Open to US relocation with employer sponsorship. <a href="mailto:multidigger7@gmail.com">multidigger7@gmail.com</a></p>
