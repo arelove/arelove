@@ -1,0 +1,83 @@
+name: Public release downloads
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 5 * * *'
+
+concurrency: release-downloads
+permissions:
+  contents: write
+
+jobs:
+  update:
+    if: github.repository == 'arelove/arelove' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Count public release assets and update the stats branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import base64, json, os, urllib.request, urllib.error
+
+          def api(path, data=None, method=None):
+              req = urllib.request.Request(
+                  'https://api.github.com/' + path,
+                  data=json.dumps(data).encode() if data is not None else None,
+                  headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                           'Content-Type': 'application/json'}, method=method)
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  return json.load(resp)
+
+          def all_pages(path):
+              page = 1
+              while True:
+                  rows = api(f'{path}?per_page=100&page={page}')
+                  yield from rows
+                  if len(rows) < 100:
+                      break
+                  page += 1
+
+          total = 0
+          for repo in all_pages('users/arelove/repos'):
+              if repo['fork'] or repo['private'] or repo['owner']['login'] != 'arelove':
+                  continue
+              path = 'repos/' + repo['full_name'] + '/releases'
+              for release in all_pages(path):
+                  if release['draft']:
+                      continue
+                  assets = release['assets']
+                  if len(assets) >= 30:
+                      assets = all_pages(f"{path}/{release['id']}/assets")
+                  total += sum(asset['download_count'] for asset in assets)
+
+          if total < 1:
+              raise RuntimeError('No downloads returned, keeping the previous count')
+          print(f'{total:,} downloads')
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="228" height="30" role="img" aria-label="{total:,} release downloads">
+            <rect width="228" height="30" rx="7" fill="#121923"/>
+            <path d="M17 7v11m-5-5 5 5 5-5m-11 6v3h12v-3" stroke="#7ee2c1" fill="none" stroke-width="1.6"/>
+            <g font-family="Verdana,sans-serif" font-size="12">
+              <text x="32" y="19" fill="#dbe4ef">Release downloads</text>
+              <text x="216" y="19" text-anchor="end" fill="#7ee2c1" font-weight="bold">{total:,}</text>
+            </g>
+          </svg>'''
+          root = 'repos/arelove/arelove/'
+          branch = 'release-stats'
+          file = 'downloads.svg'
+          try:
+              old = api(root + 'contents/' + file + '?ref=' + branch)
+          except urllib.error.HTTPError as error:
+              if error.code != 404:
+                  raise
+              tree = api(root + 'git/trees', {'tree': [
+                  {'path': file, 'mode': '100644', 'type': 'blob', 'content': svg}]})
+              first = api(root + 'git/commits', {'message': 'Initialize release counter',
+                          'tree': tree['sha'], 'parents': []})
+              api(root + 'git/refs', {'ref': 'refs/heads/' + branch, 'sha': first['sha']})
+          else:
+              if base64.b64decode(old['content']) != svg.encode():
+                  api(root + 'contents/' + file, {'branch': branch, 'sha': old['sha'],
+                      'message': 'Refresh public release downloads',
+                      'content': base64.b64encode(svg.encode()).decode()}, 'PUT')
