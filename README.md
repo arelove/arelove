@@ -33,4 +33,4 @@
 
 <p><b>wdk-safe</b> explores which Windows driver contracts Rust can enforce at compile time. <a href="https://github.com/arelove/wdk-safe/blob/HEAD/docs/SAFETY.md">Read the safety notes</a></p>
 
-<p>Open to US relocation with employer sponsorship. <a href="mailto:multidigger7@gmail.com">multidigger7@gmail.com</a></p>
+<p>Open to US relocation with employer sponsorship. 
