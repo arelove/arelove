@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="30" role="img" aria-label="748 release downloads">
+  <rect width="228" height="30" rx="7" fill="#121923"/>
+  <path d="M17 7v11m-5-5 5 5 5-5m-11 6v3h12v-3" stroke="#7ee2c1" fill="none" stroke-width="1.6"/>
+  <g font-family="Verdana,sans-serif" font-size="12">
+    <text x="32" y="19" fill="#dbe4ef">Release downloads</text>
+    <text x="216" y="19" text-anchor="end" fill="#7ee2c1" font-weight="bold">748</text>
+  </g>
+</svg>
