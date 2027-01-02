@@ -1,7 +1,7 @@
 Привет!👋 Меня зовут Валерий
 ======================================================================================================================================
 
-Web develepor
+Web developer
 -------------
 <h3 align="left">💻  Обо мне</h3>
 Я frontend-разработчик с опытом работы с React, TypeScript и JavaScript. Мне нравится создавать интуитивно понятные и эффективные пользовательские интерфейсы. Я занимаюсь программированием уже несколько лет. 
@@ -9,8 +9,8 @@ Web develepor
 Каждый новый проект — это возможность поэкспериментировать и узнать что-то новое, и я с нетерпением жду, что принесет следующий!
 <img width="12" />
 <div>
-<!-- <a href="https://github.com/arelove/freedom-launcher/stargazers"><img src="https://img.shields.io/github/stars/arelove/freedom-launcher" alt="Stars Badge"/></a> -->
-<a href="https://www.github.com/arelove" target="_blank" rel="noreferrer"><img
+
+<a href="https://github.com/arelove" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/github/followers/arelove?logo=github&style=for-the-badge&color=ec4899&labelColor=1c1917" /></a>
 <img width="12" />
 <a href="https://t.me/ar3love" target="_blank">
@@ -52,7 +52,7 @@ src="https://img.shields.io/github/followers/arelove?logo=github&style=for-the-b
   <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
 
   <img width="12" />
-  <a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=rust&theme=dark&perline=15" width="36" height="36" alt="Rust" /></a>
+  <a href="https://rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=rust&theme=dark&perline=15" width="36" height="36" alt="Rust" /></a>
 
   <img width="12" />
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
@@ -79,7 +79,7 @@ src="https://img.shields.io/github/followers/arelove?logo=github&style=for-the-b
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
   
   <img width="12" />
-  <a href="https://flask.palletsprojects.com/en/2.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="36" height="36" alt="Flask" /></a>
+  <a href="https://flask.palletsprojects.com/en/stable/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="36" height="36" alt="Flask" /></a>
   
   <img width="12" />
   <a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a>
@@ -100,23 +100,17 @@ src="https://img.shields.io/github/followers/arelove?logo=github&style=for-the-b
 
 <h3 align="left">🌐  Социальные сети :</h3>
 
-<p align="left"> <a href="https://www.github.com/arelove" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.threads.net/@ar3love_" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" /> </picture> </a></p>
+<p align="left"> <a href="https://github.com/arelove" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.threads.com/@ar3love_" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" /> </picture> </a></p>
 
 <h3 align="left">🔥   Моя статистика :</h3>
 
-<b>Моя статистика GitHub</b>
-
-<div style="display: flex; align-items: flex-start;">
-    <a href="http://www.github.com/arelove"><img src="https://github-readme-stats.vercel.app/api?username=arelove&show_icons=true&hide=&count_private=true&title_color=a855f7&text_color=ffffff&icon_color=ec4899&bg_color=1c1917&hide_border=true&show_icons=true" alt="arelove's GitHub stats" height="200"/></a>
-    <a href="https://github.com/arelove" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arelove&langs_count=7&layout=compact&title_color=a855f7&text_color=ffffff&icon_color=ec4899&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" height="200"  alt="Top Languages" /></a>
-</div>
-
+<p><a href="https://github.com/arelove/arelove/actions/workflows/downloads.yml"><img src="https://raw.githubusercontent.com/arelove/arelove/release-stats/downloads.svg" width="228" height="30" alt="Release downloads across public repositories excluding forks"></a></p>
 
 ### Поддержи меня
 
 
 <p style="display: inline-block; margin-right: 0.25rem;">
-  <a href="https://www.ko-fi.com/ar3love">
+  <a href="https://ko-fi.com/ar3love">
     <img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150"/>
   </a>
 </p>

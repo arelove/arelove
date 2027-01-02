@@ -12,7 +12,9 @@
 
 <p><b>Download</b> &nbsp; <a href="https://github.com/arelove/orbita/releases/latest">Orbita</a> &nbsp; / &nbsp; <a href="https://github.com/arelove/infinity-loop/releases/latest">Infinity Loop</a> &nbsp; / &nbsp; <a href="https://github.com/arelove/dns-switcher/releases/latest">DNS Switcher</a> &nbsp; / &nbsp; <a href="https://github.com/arelove/x-pass-remastered/releases/latest">X-Pass</a></p>
 
-<p><b>748</b> release asset downloads across my public repositories, excluding forks (Jan 2, 2027).</p>
+<p><a href="https://github.com/arelove/arelove/actions/workflows/downloads.yml"><img src="https://raw.githubusercontent.com/arelove/arelove/release-stats/downloads.svg" width="228" height="30" alt="Release downloads across public repositories excluding forks"></a></p>
+
+<sub>All release assets across my public repositories, excluding forks. Updated daily.</sub>
 
 <h2>Open source contributions</h2>
 
